@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T13:35:28.180245+00:00",
+  "updated": "2026-12-31T13:50:00.896553+00:00",
   "count": 316,
   "errors": [],
   "events": [
@@ -695,6 +695,21 @@
         "vatten",
         "biodiv",
         "klimat"
+      ],
+      "free": true
+    },
+    {
+      "id": "65a438ae8d51",
+      "title": "Lundensiskt musikliv under tre sekler: Akademiska kapellets instrumentsamling",
+      "date_iso": "2026-02-18",
+      "time": "",
+      "description": "",
+      "url": "https://www.lu.se/evenemang/lundensiskt-musikliv-under-tre-sekler-akademiska-kapellets-instrumentsamling",
+      "source_id": "lu_hallbarhet",
+      "source_name": "Lunds universitet",
+      "categories": [
+        "klimat",
+        "omstallning"
       ],
       "free": true
     },
@@ -2076,27 +2091,12 @@
       "free": true
     },
     {
-      "id": "a53f16c79424",
-      "title": "Guided Tour of Wipe All Traces – An Archive of Re-membering (In English)",
-      "date_iso": "2026-12-30",
-      "time": "",
-      "description": "",
-      "url": "https://www.lu.se/evenemang/guided-tour-wipe-all-traces-archive-re-membering-english",
-      "source_id": "lu_hallbarhet",
-      "source_name": "Lunds universitet",
-      "categories": [
-        "klimat",
-        "omstallning"
-      ],
-      "free": true
-    },
-    {
-      "id": "073f1ff765a3",
-      "title": "Uppdrag om stöd inom Helcomarbetet (2022)",
+      "id": "a25ad62bcbb5",
+      "title": "Uppdrag till Havs- och vattenmyndigheten att utvärdera effekterna av systemet med överlåtbara fiskerättigheter för det pelagiska fisket (2026)",
       "date_iso": "2026-12-31",
       "time": "",
       "description": "",
-      "url": "https://www.havochvatten.se/om-oss-kontakt-och-karriar/om-havs--och-vattenmyndigheten/regeringsuppdrag/regeringsuppdrag/2022/uppdrag-om-stod-inom-helcomarbetet-2022.html",
+      "url": "https://www.havochvatten.se/om-oss-kontakt-och-karriar/om-havs--och-vattenmyndigheten/regeringsuppdrag/regeringsuppdrag/2026/uppdrag-till-havs--och-vattenmyndigheten-att-utvardera-effekterna-av-systemet-med-overlatbara-fiskerattigheter-for-det-pelagiska-fisket-2026.html",
       "source_id": "hav",
       "source_name": "Havs- och vattenmyndigheten",
       "categories": [
@@ -2107,12 +2107,12 @@
       "free": true
     },
     {
-      "id": "aae766979174",
-      "title": "Kunskapsunderlag om vattenkraftens påverkan på ekosystem och arter (2025)",
+      "id": "31b593cb433e",
+      "title": "Granskning och registrering av stöd av mindre betydelse (2027)",
       "date_iso": "2026-12-31",
       "time": "",
       "description": "",
-      "url": "https://www.havochvatten.se/om-oss-kontakt-och-karriar/om-havs--och-vattenmyndigheten/regeringsuppdrag/regeringsuppdrag/2025/kunskapsunderlag-om-vattenkraftens-paverkan-pa-ekosystem-och-arter-2025.html",
+      "url": "https://www.havochvatten.se/om-oss-kontakt-och-karriar/om-havs--och-vattenmyndigheten/regeringsuppdrag/regeringsuppdrag/2027/granskning-och-registrering-av-stod-av-mindre-betydelse-2027.html",
       "source_id": "hav",
       "source_name": "Havs- och vattenmyndigheten",
       "categories": [
@@ -2251,6 +2251,20 @@
       "free": true
     },
     {
+      "id": "8bacbe96d00c",
+      "title": "Följ med Havsgruppen till Dansholmen",
+      "date_iso": "2027-01-10",
+      "time": "",
+      "description": "",
+      "url": "https://www.naturskyddsforeningen.se/engagera-dig/kalender/goteborg-folj-med-havsgruppen-till-dansholmen-2027-01-10-4ed31/",
+      "source_id": "naturskyddsforeningen",
+      "source_name": "Naturskyddsföreningen",
+      "categories": [
+        "biodiv"
+      ],
+      "free": true
+    },
+    {
       "id": "5d673f60052c",
       "title": "Fågelbordsräkning",
       "date_iso": "2027-01-10",
@@ -2271,20 +2285,6 @@
       "time": "",
       "description": "",
       "url": "https://www.naturskyddsforeningen.se/engagera-dig/kalender/surahammar-nyarsvandring-2027-01-10-4ed31/",
-      "source_id": "naturskyddsforeningen",
-      "source_name": "Naturskyddsföreningen",
-      "categories": [
-        "biodiv"
-      ],
-      "free": true
-    },
-    {
-      "id": "8bacbe96d00c",
-      "title": "Följ med Havsgruppen till Dansholmen",
-      "date_iso": "2027-01-10",
-      "time": "",
-      "description": "",
-      "url": "https://www.naturskyddsforeningen.se/engagera-dig/kalender/goteborg-folj-med-havsgruppen-till-dansholmen-2027-01-10-4ed31/",
       "source_id": "naturskyddsforeningen",
       "source_name": "Naturskyddsföreningen",
       "categories": [
@@ -2317,6 +2317,20 @@
       "source_name": "Naturskyddsföreningen",
       "categories": [
         "biodiv"
+      ],
+      "free": true
+    },
+    {
+      "id": "9bb93adc8c46",
+      "title": "Vill du känna dig tryggare i naturen? I denna kurs får du grundläggande kunskaper och praktiska färdigheter för att vistas ute på ett säkert, bekvämt och ansvarsfullt sätt.",
+      "date_iso": "2027-01-11",
+      "time": "18:00 - 19:30",
+      "description": "Plats: Varberg",
+      "url": "https://www.studieframjandet.se/hallands-lan/gustav-arrangemang/kurser/2027/januari/artportalen/",
+      "source_id": "studieframjandet",
+      "source_name": "Studiefrämjandet",
+      "categories": [
+        "mat"
       ],
       "free": true
     },
@@ -2363,20 +2377,6 @@
       "free": true
     },
     {
-      "id": "2a09b64583f0",
-      "title": "Norrbottens gruvnätverk",
-      "date_iso": "2027-01-12",
-      "time": "",
-      "description": "",
-      "url": "https://www.naturskyddsforeningen.se/engagera-dig/kalender/norrbottens-lan-norrbottens-gruvnatverk-2027-01-12-22595/",
-      "source_id": "naturskyddsforeningen",
-      "source_name": "Naturskyddsföreningen",
-      "categories": [
-        "biodiv"
-      ],
-      "free": true
-    },
-    {
       "id": "2ab8e56a077b",
       "title": "”Klimat-fika”",
       "date_iso": "2027-01-12",
@@ -2405,6 +2405,20 @@
       "free": true
     },
     {
+      "id": "2a09b64583f0",
+      "title": "Norrbottens gruvnätverk",
+      "date_iso": "2027-01-12",
+      "time": "",
+      "description": "",
+      "url": "https://www.naturskyddsforeningen.se/engagera-dig/kalender/norrbottens-lan-norrbottens-gruvnatverk-2027-01-12-22595/",
+      "source_id": "naturskyddsforeningen",
+      "source_name": "Naturskyddsföreningen",
+      "categories": [
+        "biodiv"
+      ],
+      "free": true
+    },
+    {
       "id": "0ff2ba8d8bbb",
       "title": "Välkommen till digital snokledarträff",
       "date_iso": "2027-01-12",
@@ -2414,6 +2428,21 @@
       "source_id": "naturskyddsforeningen",
       "source_name": "Naturskyddsföreningen",
       "categories": [
+        "biodiv"
+      ],
+      "free": true
+    },
+    {
+      "id": "302f02cd3f02",
+      "title": "Hur blir man självförsörjande på grönsaker? Hur mycket behöver man odla egentligen? Vilka grönsaker ska man satsa på?",
+      "date_iso": "2027-01-13",
+      "time": "18:00 - 20:00",
+      "description": "Plats: Malmö",
+      "url": "https://www.studieframjandet.se/skane-lan/gustav-arrangemang/kurser/2026/december/tillsammansodling--starta-och-utveckla-en-odling-tillsammans-med-andra/",
+      "source_id": "studieframjandet",
+      "source_name": "Studiefrämjandet",
+      "categories": [
+        "mat",
         "biodiv"
       ],
       "free": true
@@ -2463,12 +2492,26 @@
       "free": true
     },
     {
-      "id": "c7026e51f608",
-      "title": "Är du intresserad av skogsträdgårdsodling och perenna grönsaker men vet inte hur du ska använda dem i köket? Då är detta kursen för dig.",
+      "id": "868798f9cd69",
+      "title": "Välkommen till en av vårens kortkurser med tema hållbar mat. Här gör vi under handledning egna naturliga produkter och denna workshop fokuserar på att lära sig att baka enkelt surdegsbröd.",
       "date_iso": "2027-01-17",
       "time": "11:00 - 17:00",
       "description": "Plats: Fjugesta",
       "url": "https://www.studieframjandet.se/orebro-lan/gustav-arrangemang/kurser/2027/januari/grundkurs-i-att-mjolksyrejasa-gronsaker/",
+      "source_id": "studieframjandet",
+      "source_name": "Studiefrämjandet",
+      "categories": [
+        "mat"
+      ],
+      "free": true
+    },
+    {
+      "id": "7f5c479d17be",
+      "title": "Är du fisketillsynsperson och behöver förnya ditt förordnande? I så fall behöver du denna fortbildning.\\nPlats: Studiefrämjandet, Kristianstad",
+      "date_iso": "2027-01-18",
+      "time": "18:30 - 21:00",
+      "description": "Plats: Vallentuna",
+      "url": "https://www.studieframjandet.se/stockholms-lan/gustav-arrangemang/kurser/2027/januari/specialsok-temakvall-djupa-diffusa-och-svaratkomliga-gommor--danderyd-taby-bk/",
       "source_id": "studieframjandet",
       "source_name": "Studiefrämjandet",
       "categories": [
@@ -2679,20 +2722,6 @@
       "free": true
     },
     {
-      "id": "8b0ee244f5c4",
-      "title": "SAVE THE DATE!",
-      "date_iso": "2027-01-24",
-      "time": "10:00 - 13:00",
-      "description": "Plats: Strängnäs",
-      "url": "https://www.studieframjandet.se/sormlands-lan/gustav-arrangemang/kalenderhandelser/2027/januari/vintervandring-i-stadsskogen-med-samling-vid-elden-241/",
-      "source_id": "studieframjandet",
-      "source_name": "Studiefrämjandet",
-      "categories": [
-        "mat"
-      ],
-      "free": true
-    },
-    {
       "id": "07a8bafc2ad0",
       "title": "Vårupptakt Kristianstad",
       "date_iso": "2027-01-25",
@@ -2757,20 +2786,6 @@
       "url": "https://jordbruksverket.se/om-jordbruksverket/kurser-och-seminarier",
       "source_id": "jordbruksverket",
       "source_name": "Jordbruksverket",
-      "categories": [
-        "mat"
-      ],
-      "free": true
-    },
-    {
-      "id": "59d9ad41ad44",
-      "title": "Välkommen till en workshop i hållbar matlagning. Här gör vi under handledning våra egna naturliga produkter och denna gång fokuserar vi på fermentering av grönsaker.",
-      "date_iso": "2027-01-27",
-      "time": "18:00 - 20:15",
-      "description": "Plats: Göteborg",
-      "url": "https://www.studieframjandet.se/vastra-gotalands-lan/gustav-arrangemang/kurser/2027/januari/enkelt-surdegsbrod-januari/",
-      "source_id": "studieframjandet",
-      "source_name": "Studiefrämjandet",
       "categories": [
         "mat"
       ],
@@ -2920,22 +2935,8 @@
       "free": true
     },
     {
-      "id": "53afe1d2f991",
-      "title": "Hur är egentligen din hund? vad har den för personlighet? En föreläsning som ger svar på fler av våra frågor om varför vår hund är som den är.",
-      "date_iso": "2027-01-31",
-      "time": "18:00 - 18:01",
-      "description": "Plats: Vimmerby",
-      "url": "https://www.studieframjandet.se/kalmar-lan/gustav-arrangemang/kurser/2026/oktober/intresseanmalan-for-kurser/",
-      "source_id": "studieframjandet",
-      "source_name": "Studiefrämjandet",
-      "categories": [
-        "mat"
-      ],
-      "free": true
-    },
-    {
-      "id": "89b9ed4ad57b",
-      "title": "Vill du ta en riktig jägarexamen? Läs jägarskolan hos oss!",
+      "id": "275aee5c2dfc",
+      "title": "Specialsök Temakväll: ”Höga gömmor” - Danderyd Täby Brukshundklubb",
       "date_iso": "2027-02-01",
       "time": "16:30 - 18:00",
       "description": "Plats: Västervik",
@@ -3020,8 +3021,8 @@
       "free": true
     },
     {
-      "id": "4852ad97ce15",
-      "title": "Välkommen till föreläsning, samtal och fika, tillsammans med förädlingsodlare Frida Karlsson Munk!",
+      "id": "96a4d3aed2d6",
+      "title": "Låt dig inspireras av Indiens rika matkultur och lär känna spiskummin, koriander och kryddnejlika på djupet. Välkommen till en kväll fylld av dofter, smaker, gemenskap och matglädje!",
       "date_iso": "2027-02-07",
       "time": "10:00 - 13:00",
       "description": "Plats: Hjo",
@@ -3031,20 +3032,6 @@
       "categories": [
         "mat",
         "biodiv"
-      ],
-      "free": true
-    },
-    {
-      "id": "b3ec12789370",
-      "title": "Är du nyfiken på att odla tillsammans med andra? I den här studiecirkeln får ni gemensamt utforska vad det innebär att starta, organisera och driva en tillsammansodling med stöd av studiematerialet Tillsammansodling.",
-      "date_iso": "2027-02-07",
-      "time": "15:00 - 17:00",
-      "description": "Plats: Västerås",
-      "url": "https://www.studieframjandet.se/vastmanlands-lan/gustav-arrangemang/kalenderhandelser/2027/februari/snodroppar---en-galantofils-bekannelser/",
-      "source_id": "studieframjandet",
-      "source_name": "Studiefrämjandet",
-      "categories": [
-        "omstallning"
       ],
       "free": true
     },
@@ -3187,8 +3174,7 @@
       "source_id": "studieframjandet",
       "source_name": "Studiefrämjandet",
       "categories": [
-        "mat",
-        "biodiv"
+        "mat"
       ],
       "free": true
     },
@@ -3232,20 +3218,6 @@
       "source_name": "Hushållningssällskapet",
       "categories": [
         "omstallning"
-      ],
-      "free": true
-    },
-    {
-      "id": "0d97100338cb",
-      "title": "Välkommen till en av vårens kortkurser med tema hållbar mat. Här gör vi under handledning egna naturliga produkter och denna workshop fokuserar på att lära sig att baka enkelt surdegsbröd.",
-      "date_iso": "2027-02-11",
-      "time": "17:30 - 20:30",
-      "description": "Plats: Umeå",
-      "url": "https://www.studieframjandet.se/vasterbottens-lan/gustav-arrangemang/kurser/2027/februari/laga-vegetariskt-med-smak-av-indien/",
-      "source_id": "studieframjandet",
-      "source_name": "Studiefrämjandet",
-      "categories": [
-        "mat"
       ],
       "free": true
     },
@@ -3322,20 +3294,6 @@
       "free": true
     },
     {
-      "id": "368aab890780",
-      "title": "Föreställ dig: Februari. Översvämning. Strömavbrott. Dricksvatten och avlopp slutar fungera. Inom en timme måste tiotusentals Kristianstadsbor lämna staden. Men vart ska människor ta vägen? Hur snabbt kan 45 000 personer evakueras till Österslöv, Ekestad, Arkelstorp, Oppmanna och Vånga?",
-      "date_iso": "2027-02-14",
-      "time": "14:15 - 16:45",
-      "description": "Plats: Åtvidaberg",
-      "url": "https://www.studieframjandet.se/ostergotlands-lan/gustav-arrangemang/kurser/2027/februari/nosework-nyborjare2/",
-      "source_id": "studieframjandet",
-      "source_name": "Studiefrämjandet",
-      "categories": [
-        "mat"
-      ],
-      "free": true
-    },
-    {
       "id": "0f8c48a39aec",
       "title": "Uppföljning och utvärdering av åtgärder mot övergödning (2025)",
       "date_iso": "2027-02-15",
@@ -3368,8 +3326,8 @@
       "free": true
     },
     {
-      "id": "ef47848fcb1a",
-      "title": "Vår populära och kompletta jägarskola ger dig en gedigen teoretisk kunskap om jakt, vilt och natur samt en praktisk skytteutbildning med stort fokus på säkerhet och etik.  Vi har ett nära samarbete med vår medlemsorganisation Svenska Jägareförbundet och har erbjudit Jägarskolan sedan 1985.",
+      "id": "2e0a89bcb418",
+      "title": "Vår populära och kompletta jägarskola ger dig en gedigen teoretisk kunskap om jakt, vilt och natur samt en praktisk skytteutbildning med stort fokus på säkerhet och etik.  Vi har ett nära samarbete med vår medlemsorganisation Svenska Jägareförbundet och har erbjudit Jägarskolan sedan 80-talet.",
       "date_iso": "2027-02-15",
       "time": "18:00 - 21:00",
       "description": "Plats: Kristianstad",
@@ -3424,21 +3382,6 @@
       "categories": [
         "omstallning",
         "mat"
-      ],
-      "free": true
-    },
-    {
-      "id": "3716d061361a",
-      "title": "Välkommen till en av vårens kortkurser med tema hållbar mat. Här gör vi under handledning egna naturliga produkter och denna workshop fokuserar på att lära sig att baka enkelt surdegsbröd.",
-      "date_iso": "2027-02-16",
-      "time": "18:00 - 20:30",
-      "description": "",
-      "url": "https://www.studieframjandet.se/stockholms-lan/gustav-arrangemang/kurser/2027/februari/tradgardsdesign-pa-distans--fran-ide-till-fardig-tradgardsritning/",
-      "source_id": "studieframjandet",
-      "source_name": "Studiefrämjandet",
-      "categories": [
-        "mat",
-        "biodiv"
       ],
       "free": true
     },
@@ -3572,6 +3515,21 @@
       "free": true
     },
     {
+      "id": "3089ff2812e8",
+      "title": "Välkommen till en praktisk workshop där du får upptäcka mjölksyrning och lära dig mer om hur grönsaker kan fermenteras.",
+      "date_iso": "2027-02-24",
+      "time": "18:00 - 20:15",
+      "description": "Plats: Göteborg",
+      "url": "https://www.studieframjandet.se/vastra-gotalands-lan/gustav-arrangemang/kurser/2027/februari/enkelt-surdegsbrod-februari/",
+      "source_id": "studieframjandet",
+      "source_name": "Studiefrämjandet",
+      "categories": [
+        "mat",
+        "biodiv"
+      ],
+      "free": true
+    },
+    {
       "id": "c2216ba4c74c",
       "title": "LU Land föreläsning: Vindkraftens miljöpåverkan - från fåglar, fladdermöss, mikroplaster till tillståndsprocesser och ärendehantering",
       "date_iso": "2027-02-24",
@@ -3616,8 +3574,8 @@
       "free": true
     },
     {
-      "id": "74cfbee57f45",
-      "title": "Starta odlingssäsongen med en inspirerande föreläsning av Olle Olsson från Lilla Jordbruket. Få praktiska tips för att lyckas med sådder, plantor och förberedelser.",
+      "id": "204ebec0292b",
+      "title": "Hur var, när och varför ska man så? Under Lilla så-skolan går vi igenom grunderna i odling, från försådd och kallsådd till omskolning, utplantering och smart odlingsplanering. Perfekt för dig som vill få en bra start på odlingssäsongen!",
       "date_iso": "2027-02-25",
       "time": "17:30 - 20:00",
       "description": "Plats: Tidaholm",
@@ -3642,6 +3600,20 @@
         "vatten",
         "biodiv",
         "klimat"
+      ],
+      "free": true
+    },
+    {
+      "id": "7da120d30ceb",
+      "title": "En föreläsning med Helena Gustafsson, trädgårdsdesigner",
+      "date_iso": "2027-02-27",
+      "time": "10:00 - 15:00",
+      "description": "Plats: Karlstad",
+      "url": "https://www.studieframjandet.se/varmlands-lan/gustav-arrangemang/kalenderhandelser/2027/februari/traffa-karlstads-tradgardssallskap/",
+      "source_id": "studieframjandet",
+      "source_name": "Studiefrämjandet",
+      "categories": [
+        "omstallning"
       ],
       "free": true
     },
@@ -3672,20 +3644,6 @@
       "source_name": "SV Studieförbundet",
       "categories": [
         "mat"
-      ],
-      "free": true
-    },
-    {
-      "id": "dc28aeb121da",
-      "title": "Lär dig hur du kan odla mer av din egen mat, öka din självförsörjning och skapa en odling som ger resultat utifrån just dina förutsättningar.",
-      "date_iso": "2027-03-02",
-      "time": "18:00 - 20:30",
-      "description": "Plats: Linköping",
-      "url": "https://www.studieframjandet.se/ostergotlands-lan/gustav-arrangemang/kurser/2027/mars/odla-din-egen-mat/",
-      "source_id": "studieframjandet",
-      "source_name": "Studiefrämjandet",
-      "categories": [
-        "omstallning"
       ],
       "free": true
     },
@@ -3743,6 +3701,21 @@
       "source_name": "Hushållningssällskapet",
       "categories": [
         "omstallning"
+      ],
+      "free": true
+    },
+    {
+      "id": "83e580ee8eb3",
+      "title": "Välkommen till föreläsning, samtal och fika, tillsammans med förädlingsodlare Frida Karlsson Munk!",
+      "date_iso": "2027-03-10",
+      "time": "18:00 - 20:15",
+      "description": "Plats: Göteborg",
+      "url": "https://www.studieframjandet.se/vastra-gotalands-lan/gustav-arrangemang/kurser/2027/mars/mjolksyrefermentera-gronsaker-mars/",
+      "source_id": "studieframjandet",
+      "source_name": "Studiefrämjandet",
+      "categories": [
+        "mat",
+        "biodiv"
       ],
       "free": true
     },
@@ -3863,8 +3836,8 @@
       "free": true
     },
     {
-      "id": "5a35cdc50078",
-      "title": "Starta odlingssäsongen på Lilla Jordbruket med en inspirerande förmiddag full av praktiska tips, smarta odlingsmetoder och frösådd att ta med hem.",
+      "id": "2f11755a8e1e",
+      "title": "Hur får du trädgårdens olika delar att hänga ihop? Hur skapar du en plats som både är vacker, funktionell och passar just ditt sätt att leva? Hur får du trädgårdens olika delar att hänga ihop? Hur skapar du en plats som både är vacker, funktionell och passar just ditt sätt att leva?",
       "date_iso": "2027-03-17",
       "time": "19:00 - 20:30",
       "description": "",
@@ -3972,6 +3945,20 @@
       "url": "https://hushallningssallskapet.se/kalender/falkenbergsrevyn/",
       "source_id": "hushallningssallskapet",
       "source_name": "Hushållningssällskapet",
+      "categories": [
+        "omstallning"
+      ],
+      "free": true
+    },
+    {
+      "id": "1c0e975faf68",
+      "title": "Starta odlingssäsongen på Lilla Jordbruket med en inspirerande förmiddag full av praktiska tips, smarta odlingsmetoder och frösådd att ta med hem.",
+      "date_iso": "2027-03-23",
+      "time": "18:00 - 21:00",
+      "description": "Plats: Stockholm",
+      "url": "https://www.studieframjandet.se/stockholms-lan/gustav-arrangemang/kurser/2027/mars/tradgardskurs---beskarning-av-trad-buskar-och-hackar-/",
+      "source_id": "studieframjandet",
+      "source_name": "Studiefrämjandet",
       "categories": [
         "omstallning"
       ],
@@ -4104,6 +4091,20 @@
       "free": true
     },
     {
+      "id": "49aa8650c7ad",
+      "title": "Välkommen till en workshop i hållbar matlagning. Här gör vi under handledning våra egna naturliga produkter och denna gång fokuserar vi på fermentering av grönsaker.",
+      "date_iso": "2027-03-31",
+      "time": "18:00 - 20:15",
+      "description": "Plats: Göteborg",
+      "url": "https://www.studieframjandet.se/vastra-gotalands-lan/gustav-arrangemang/kurser/2027/mars/enkelt-surdegsbrod-mars/",
+      "source_id": "studieframjandet",
+      "source_name": "Studiefrämjandet",
+      "categories": [
+        "mat"
+      ],
+      "free": true
+    },
+    {
       "id": "b1eaeac45cbc",
       "title": "LU Land föreläsning: Grundvatten - samhällets viktigaste livlina och minst övervakade infrastruktur",
       "date_iso": "2027-03-31",
@@ -4114,20 +4115,6 @@
       "source_name": "LU Land",
       "categories": [
         "klimat",
-        "omstallning"
-      ],
-      "free": true
-    },
-    {
-      "id": "af89de9fddce",
-      "title": "Hur får du trädgårdens olika delar att hänga ihop? Hur skapar du en plats som både är vacker, funktionell och passar just ditt sätt att leva? Hur får du trädgårdens olika delar att hänga ihop? Hur skapar du en plats som både är vacker, funktionell och passar just ditt sätt att leva?",
-      "date_iso": "2027-04-03",
-      "time": "10:00 - 13:00",
-      "description": "Plats: Olofstorp",
-      "url": "https://www.studieframjandet.se/vastra-gotalands-lan/gustav-arrangemang/kalenderhandelser/2027/april/inspirationsdag-pa-lilla-jordbruket/",
-      "source_id": "studieframjandet",
-      "source_name": "Studiefrämjandet",
-      "categories": [
         "omstallning"
       ],
       "free": true
@@ -4330,14 +4317,13 @@
       "id": "da1372c7f4f7",
       "title": "Låt dig inspireras av Indiens rika matkultur och lär känna spiskummin, koriander och kryddnejlika på djupet. Välkommen till en kväll fylld av dofter, smaker, gemenskap och matglädje!",
       "date_iso": "2027-05-09",
-      "time": "15:00 - 17:15",
-      "description": "Plats: Upphärad",
-      "url": "https://www.studieframjandet.se/vastra-gotalands-lan/gustav-arrangemang/kurser/2027/maj/sjalvforsorjande-pa-gronsaker--inspirationsforelasning-med-guidad-visning/",
+      "time": "10:00 - 15:00",
+      "description": "Plats: Nyköping",
+      "url": "https://www.studieframjandet.se/sormlands-lan/gustav-arrangemang/kalenderhandelser/2027/maj/smaka-pa-skogstradgarden-2/",
       "source_id": "studieframjandet",
       "source_name": "Studiefrämjandet",
       "categories": [
-        "mat",
-        "biodiv"
+        "mat"
       ],
       "free": true
     },
@@ -4476,6 +4462,20 @@
         "vatten",
         "biodiv",
         "klimat"
+      ],
+      "free": true
+    },
+    {
+      "id": "b70f3ed2d1d6",
+      "title": "Hur är egentligen din hund? vad har den för personlighet? En föreläsning som ger svar på fler av våra frågor om varför vår hund är som den är.",
+      "date_iso": "2027-07-02",
+      "time": "17:00 - 21:00",
+      "description": "Plats: Garphyttan",
+      "url": "https://www.studieframjandet.se/orebro-lan/gustav-arrangemang/kalenderhandelser/2027/augusti/entomologimotet-2027/",
+      "source_id": "studieframjandet",
+      "source_name": "Studiefrämjandet",
+      "categories": [
+        "mat"
       ],
       "free": true
     },
